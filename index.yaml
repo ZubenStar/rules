@@ -6,3 +6,11 @@ rulesets:
     format: yaml
     path: rulesets/apple/app-store-download-direct.yaml
     description: Route App Store browsing, purchase, download, and update traffic directly.
+
+  - name: Blizzard
+    title: Blizzard Games
+    category: game
+    behavior: classical
+    format: yaml
+    path: rulesets/game/Blizzard.yaml
+    description: Route Battle.net and Blizzard game traffic (Hearthstone, WoW, Diablo, Overwatch, etc.)

@@ -1,0 +1,53 @@
+payload:
+  # Battle.net / Blizzard International
+  - DOMAIN-SUFFIX,battle.net
+  - DOMAIN-SUFFIX,battlenet.com
+  - DOMAIN-SUFFIX,battlenet.com.cn
+  - DOMAIN-SUFFIX,blizzard.com
+  - DOMAIN-SUFFIX,blizzard-dns.com
+  - DOMAIN-SUFFIX,blizzardgames.cn
+  - DOMAIN-SUFFIX,blizzardgearstore.com
+  - DOMAIN-SUFFIX,blzstatic.cn
+
+  # Blizzard CDN (Akamai)
+  - DOMAIN-SUFFIX,blizzcon-a.akamaihd.net
+  - DOMAIN-SUFFIX,blz-contentstack.com
+  - DOMAIN-SUFFIX,blz.nosdn.127.net
+  - DOMAIN-SUFFIX,blzddist1-a.akamaihd.net
+  - DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
+  - DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
+  - DOMAIN-SUFFIX,blznav.akamaized.net
+  - DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
+  - DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
+  - DOMAIN-SUFFIX,bnetshopus.akamaized.net
+
+  # Blizzard Korea
+  - DOMAIN-SUFFIX,blizzard.nefficient.co.kr
+
+  # Hearthstone
+  - DOMAIN-SUFFIX,playhearthstone.com
+  - DOMAIN-SUFFIX,firesidegatherings.com
+
+  # World of Warcraft
+  - DOMAIN-SUFFIX,worldofwarcraft.com
+  - DOMAIN-SUFFIX,wow.nosdn.127.net
+
+  # Diablo
+  - DOMAIN-SUFFIX,diablo3.com
+  - DOMAIN-SUFFIX,diabloimmortal.com
+
+  # Overwatch & StarCraft
+  - DOMAIN-SUFFIX,overwatch.nosdn.127.net
+  - DOMAIN-SUFFIX,playoverwatch.com
+  - DOMAIN-SUFFIX,starcraft.com
+  - DOMAIN-SUFFIX,starcraft2.com
+  - DOMAIN-SUFFIX,sc2.nosdn.127.net
+
+  # Heroes of the Storm
+  - DOMAIN-SUFFIX,heroesofthestorm.com
+
+  # Warcraft 3
+  - DOMAIN-SUFFIX,playwarcraft3.com
+
+  # Blizzard ASN (57976)
+  - IP-ASN,57976

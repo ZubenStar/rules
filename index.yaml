@@ -1,0 +1,8 @@
+rulesets:
+  - name: app-store-download-direct
+    title: App Store Download Direct
+    category: apple
+    behavior: classical
+    format: yaml
+    path: rulesets/apple/app-store-download-direct.yaml
+    description: Route App Store browsing, purchase, download, and update traffic directly.

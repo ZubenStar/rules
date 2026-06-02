@@ -1,0 +1,17 @@
+# Mihomo / Clash rule-provider
+# Usage:
+#   behavior: classical
+#   format: yaml
+#
+# Purpose:
+#   Route App Store browsing, purchase, download, and update traffic directly.
+payload:
+  - DOMAIN-SUFFIX,apps.apple.com
+  - DOMAIN-SUFFIX,appstore.com
+  - DOMAIN-SUFFIX,itunes.apple.com
+  - DOMAIN-SUFFIX,mzstatic.com
+  - DOMAIN-SUFFIX,aaplimg.com
+  - DOMAIN-SUFFIX,cdn-apple.com
+  - DOMAIN-SUFFIX,appldnld.apple.com
+  - DOMAIN-SUFFIX,swcdn.apple.com
+  - DOMAIN-SUFFIX,updates.cdn-apple.com

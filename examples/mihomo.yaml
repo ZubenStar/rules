@@ -1,0 +1,12 @@
+rule-providers:
+  AppStoreDownloadDirect:
+    type: http
+    behavior: classical
+    format: yaml
+    path: ./ruleset/app-store-download-direct.yaml
+    url: https://raw.githubusercontent.com/<username>/<repo>/<branch>/rulesets/apple/app-store-download-direct.yaml
+    interval: 86400
+
+rules:
+  # Put this before broader Apple, proxy, GEOIP, MATCH, or FINAL rules.
+  - RULE-SET,AppStoreDownloadDirect,DIRECT

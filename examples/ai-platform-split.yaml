@@ -1,0 +1,26 @@
+# 把 AI 流量按平台拆到不同策略组（配合面板的 ChatGPT平台 / Claude平台 组）
+#
+# 1) 在 rule-providers 注册两个 provider（走你自己的 release 分支）：
+rule-providers:
+  ChatGPTPlatform:
+    type: http
+    behavior: classical
+    format: yaml
+    path: ./ruleset/chatgpt.yaml
+    url: https://raw.githubusercontent.com/ZubenStar/rules/<branch>/rulesets/ai/chatgpt.yaml
+    interval: 86400
+  ClaudePlatform:
+    type: http
+    behavior: classical
+    format: yaml
+    path: ./ruleset/claude.yaml
+    url: https://raw.githubusercontent.com/ZubenStar/rules/<branch>/rulesets/ai/claude.yaml
+    interval: 86400
+
+# 2) 在 rules 里，把这两条放在 AI Suite / ai / AI平台 等更宽泛的 AI 规则之前，
+#    确保拆分的优先级更高（域名被各自的平台组接管）：
+rules:
+  # ...现有规则，保持位置...
+  - RULE-SET,ChatGPTPlatform,ChatGPT平台
+  - RULE-SET,ClaudePlatform,Claude平台
+  # ...之后才是 AI平台 / MATCH 等兜底规则...

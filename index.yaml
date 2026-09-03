@@ -14,3 +14,19 @@ rulesets:
     format: yaml
     path: rulesets/game/Blizzard.yaml
     description: Route Battle.net and Blizzard game traffic (Hearthstone, WoW, Diablo, Overwatch, etc.)
+
+  - name: chatgpt
+    title: ChatGPT / OpenAI Platform
+    category: ai
+    behavior: classical
+    format: yaml
+    path: rulesets/ai/chatgpt.yaml
+    description: Route ChatGPT and OpenAI platform traffic (site, API, CDN) to a ChatGPT-capable proxy group.
+
+  - name: claude
+    title: Claude / Anthropic Platform
+    category: ai
+    behavior: classical
+    format: yaml
+    path: rulesets/ai/claude.yaml
+    description: Route Claude and Anthropic platform traffic (site, API, console, CDN) to a Claude-capable proxy group.

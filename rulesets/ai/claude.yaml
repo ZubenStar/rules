@@ -1,0 +1,19 @@
+# Mihomo / Clash rule-provider
+# Source reference: dler-io/Rules "AI Suite" (Claude section)
+#   https://cdn.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/AI%20Suite.yaml
+# Usage:
+#   behavior: classical
+#   format: yaml
+#
+# Purpose:
+#   Route Claude / Anthropic platform traffic (site, web app, console, API,
+#   and CDN) to a Claude-capable proxy group (e.g. "Claude平台").
+#   All entries are authoritative from dler-io AI Suite.
+#   claude.com / claudeusercontent.com are Claude-owned even though they are
+#   not subdomains of claude.ai / anthropic.com.
+payload:
+  # Claude
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
